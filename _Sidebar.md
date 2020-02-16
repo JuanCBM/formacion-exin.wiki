@@ -6,3 +6,4 @@
 * [5. Ciclo de vida](https://github.com/JuanCBM/formacion-exin/wiki/5.-Ciclo-de-vida)
 * [6. Roles](https://github.com/JuanCBM/formacion-exin/wiki/6.-Roles)
 * [7. Reuniones](https://github.com/JuanCBM/formacion-exin/wiki/7.-Reuniones)
+* [8. Backlog](https://github.com/JuanCBM/formacion-exin/wiki/8.-Backlog)
