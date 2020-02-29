@@ -13,3 +13,4 @@
    * [10. Definition Of Done](https://github.com/JuanCBM/formacion-exin/wiki/10.-Definition-Of-Done)
 *  **Planificación y estimación**
    * [11. Sprint Planning](https://github.com/JuanCBM/formacion-exin/wiki/11.-Sprint-Planning)
+   * [12. Daily Meeting](https://github.com/JuanCBM/formacion-exin/wiki/12.-Daily-Meeting)
