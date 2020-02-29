@@ -7,3 +7,4 @@
 * [6. Roles](https://github.com/JuanCBM/formacion-exin/wiki/6.-Roles)
 * [7. Reuniones](https://github.com/JuanCBM/formacion-exin/wiki/7.-Reuniones)
 * [8. Backlog](https://github.com/JuanCBM/formacion-exin/wiki/8.-Backlog)
+* [9. Historias de Usuario](https://github.com/JuanCBM/formacion-exin/wiki/9.-Historias-de-Usuario)
