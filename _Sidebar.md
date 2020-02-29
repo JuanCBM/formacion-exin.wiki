@@ -7,7 +7,7 @@
    * [4. Prácticas ágiles](https://github.com/JuanCBM/formacion-exin/wiki/4.-Pr%C3%A1cticas-%C3%A1giles)
    * [5. Ciclo de vida](https://github.com/JuanCBM/formacion-exin/wiki/5.-Ciclo-de-vida)
    * [6. Roles](https://github.com/JuanCBM/formacion-exin/wiki/6.-Roles)
-   * [7. Reuniones](https://github.com/JuanCBM/formacion-exin/wiki/7.-Reuniones)
+   * [7. Reuniones o Eventos](https://github.com/JuanCBM/formacion-exin/wiki/7.-Reuniones-o-Eventos)
    * [8. Backlog](https://github.com/JuanCBM/formacion-exin/wiki/8.-Backlog)
    * [9. Historias de Usuario](https://github.com/JuanCBM/formacion-exin/wiki/9.-Historias-de-Usuario)
    * [10. Definition Of Done](https://github.com/JuanCBM/formacion-exin/wiki/10.-Definition-Of-Done)
