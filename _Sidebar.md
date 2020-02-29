@@ -14,3 +14,4 @@
 *  **Planificación y estimación**
    * [11. Sprint Planning](https://github.com/JuanCBM/formacion-exin/wiki/11.-Sprint-Planning)
    * [12. Daily Meeting](https://github.com/JuanCBM/formacion-exin/wiki/12.-Daily-Meeting)
+*  **Monitorización**
