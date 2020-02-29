@@ -12,3 +12,4 @@
    * [9. Historias de Usuario](https://github.com/JuanCBM/formacion-exin/wiki/9.-Historias-de-Usuario)
    * [10. Definition Of Done](https://github.com/JuanCBM/formacion-exin/wiki/10.-Definition-Of-Done)
 *  **Planificación y estimación**
+   * [11. Sprint Planning](https://github.com/JuanCBM/formacion-exin/wiki/11.-Sprint-Planning)
