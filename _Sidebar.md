@@ -17,4 +17,7 @@
 *  **Monitorización**
    * [13. Monitorización](https://github.com/JuanCBM/formacion-exin/wiki/13.-Monitorizaci%C3%B3n)
 *  **Conceptos Avanzados**
-   * [14. Conceptos Avanzados](https://github.com/JuanCBM/formacion-exin/wiki/14.-Conceptos-avanzados)
+   * [14. Modelo de Cynefin](https://github.com/JuanCBM/formacion-exin/wiki/14.-Modelo-de-Cynefin)
+   * [15. Scrum en proyectos grandes](https://github.com/JuanCBM/formacion-exin/wiki/15.-Scrum-en-proyectos-grandes)
+   * [16. Dividir equipos](https://github.com/JuanCBM/formacion-exin/wiki/16.-Dividir-equipos)
+   * [17. Contratos de proyectos](https://github.com/JuanCBM/formacion-exin/wiki/17.-Contratos-de-proyectos)
