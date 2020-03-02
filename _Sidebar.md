@@ -21,3 +21,4 @@
    * [15. Scrum en proyectos grandes](https://github.com/JuanCBM/formacion-exin/wiki/15.-Scrum-en-proyectos-grandes)
    * [16. Dividir equipos](https://github.com/JuanCBM/formacion-exin/wiki/16.-Dividir-equipos)
    * [17. Contratos de proyectos](https://github.com/JuanCBM/formacion-exin/wiki/17.-Contratos-de-proyectos)
+   * [18. Espacio de trabajo ágil](https://github.com/JuanCBM/formacion-exin/wiki/18.-Espacio-de-trabajo-%C3%A1gil)
