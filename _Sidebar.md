@@ -15,3 +15,5 @@
    * [11. Sprint Planning](https://github.com/JuanCBM/formacion-exin/wiki/11.-Sprint-Planning)
    * [12. Daily Meeting](https://github.com/JuanCBM/formacion-exin/wiki/12.-Daily-Meeting)
 *  **Monitorización**
+   * [13. Monitorización](https://github.com/JuanCBM/formacion-exin/wiki/13.-Monitorizaci%C3%B3n)
+*  **Conceptos Avanzados**
